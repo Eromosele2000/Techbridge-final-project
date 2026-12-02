@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,24 +19,72 @@
     </header>
 
     <main class="container">
-        <h2>Intern Dashboard</h2>
-
-        <section id="intern-info">
-            <h3>Welcome, Intern!</h3>
-            <p>Track: Web Development</p>
-            <p>Status: In Progress</p>
+        <section class="dashboard-heading">
+            <h2>Intern Dashboard</h2>
+            <p>Welcome back, Marvellous! Track your learning journey and internship progress.</p>
         </section>
 
-        <section id="progress">
+        <section id="intern-info" class="card">
+            <h3>Intern Information</h3>
+            <p><strong>Name:</strong> Marvellous Rufus</p>
+            <p><strong>Track:</strong> Web Development</p>
+            <p><strong>Status:</strong> In Progress</p>
+        </section>
+
+        <section id="progress" class="card">
             <h3>Internship Progress</h3>
-            <p>Loading task progress...</p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h4>Total Tasks</h4>
+                    <p id="total-tasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h4>Completed</h4>
+                    <p id="completed-tasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h4>In Progress</h4>
+                    <p id="in-progress-tasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h4>Remaining</h4>
+                    <p id="remaining-tasks">0</p>
+                </div>
+            </div>
+
+            <div class="progress-info">
+                <div class="progress-label">
+                    <span>Overall Progress</span>
+                    <strong id="progress-percentage">0%</strong>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progress-bar" class="progress-fill"></div>
+                </div>
+            </div>
         </section>
 
-        <section id="tasks">
+        <section class="card">
             <h3>Internship Tasks</h3>
-            <p>Loading tasks...</p>
+
+            <input
+                type="search"
+                id="task-search"
+                placeholder="Search tasks..."
+                aria-label="Search internship tasks"
+            >
+
+            <p id="loading-message">Loading tasks...</p>
+            <p id="error-message" hidden></p>
+
+            <div id="tasks"></div>
         </section>
     </main>
+
     <script src="scripts/dashboard.js"></script>
 </body>
 </html>
