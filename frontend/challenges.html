@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,12 +19,46 @@
     </header>
 
     <main class="container">
-        <h2>Challenge Hub</h2>
-        <p>Explore practical challenges and improve your skills.</p>
 
-        <section id="challenge-list">
+        <section class="dashboard-heading">
+            <h2>Challenge Hub</h2>
+            <p>Explore practical challenges, build your skills, and put your knowledge into action.</p>
+        </section>
+
+        <section class="card">
+            <h3>Explore Challenges</h3>
+
+            <input
+                type="search"
+                id="challenge-search"
+                placeholder="Search challenges..."
+                aria-label="Search challenges"
+            >
+
+            <div class="filter-controls">
+
+                <select id="track-filter" aria-label="Filter by track">
+                    <option value="all">All Tracks</option>
+                    <option value="Data Analytics">Data Analytics</option>
+                    <option value="Web Development">Web Development</option>
+                </select>
+
+                <select id="difficulty-filter" aria-label="Filter by difficulty">
+                    <option value="all">All Difficulties</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+
+            </div>
+        </section>
+
+        <section id="challenge-list" class="challenge-grid">
             <p>Loading challenges...</p>
         </section>
+
+        <div id="challenge-details" class="card" hidden></div>
+
     </main>
 
     <script src="scripts/challenges.js"></script>
